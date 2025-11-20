@@ -1,0 +1,9 @@
+{% load static %}
+<script>
+    setTimeout(function(){
+        document.getElementById('myVid').play();
+    },5000);
+</script>
+<video id="myVid" height="400" controls autoplay="TRUE" muted="False" loop="TRUE">
+    <source src='{% static '/img/mov_bbb.mp4' %}' type="video/mp4">
+</video>
